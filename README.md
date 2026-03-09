@@ -1,67 +1,34 @@
-# Assistive Communication App for Deaf, Mute, and Visually Impaired
+# Vakpatir: Flutter Text-to-Speech (TTS) App
 
-This Flutter application is designed to provide an inclusive communication platform for users with speech, hearing, and vision impairments. The app enables users to communicate effectively using features such as text-to-speech and Braille.
+## 🎯 Overview
+Vakpatir is a cross-platform mobile application built using the Flutter framework. It focuses on accessibility and utility by integrating robust Text-to-Speech (TTS) capabilities, allowing the application to read out text content intelligently to the user.
 
-## Features
+## 🚀 Key Features
+- **Cross-Platform Support**: Compiles natively for iOS, Android, Web, and Desktop environments from a single codebase.
+- **Text-to-Speech Integration**: Leverages the `flutter_tts` package for high-quality, customizable voice synthesis.
+- **Modern UI/UX**: Uses Material Design principles and `font_awesome_flutter` icons for an intuitive and accessible user experience.
 
-- Text-to-speech for easy communication  
-- Support for Braille input/output for visually impaired users  
-- Simple and accessible user interface  
-- Multimodal communication support tailored for differently-abled users  
+## 🛠️ Technology Stack
+- **Framework**: Flutter
+- **Language**: Dart (SDK >= 2.17.0 with Sound Null Safety)
+- **Key Packages**: `flutter_tts`, `cupertino_icons`, `font_awesome_flutter`
 
-## Getting Started
+## 💻 How to Run
 
-This project is built with Flutter and can be run on Android devices.
-
-### Prerequisites
-
-- [Flutter SDK](https://flutter.dev/docs/get-started/install)  
-- Android device or emulator with USB debugging enabled  
-
-### Running the App
-
-1. Clone the repository:  
-   ```bash
-   git clone https://github.com/TATIREDDY-HEMESHWAR-REDDY/Assistive-Communication-App-for-Deaf-Mute-and-Visually-Impaired.git
-Navigate into the project folder:
-
-bash
-Copy
-Edit
-cd vakpatir
-Get Flutter dependencies:
-
-bash
-Copy
-Edit
-flutter pub get
-Run the app on a connected device:
-
-bash
-Copy
-Edit
-flutter run
-Resources
-Flutter Documentation
-
-Text-to-Speech in Flutter
-
-Braille Support Resources
-
-Feel free to contribute, report issues, or suggest features!
-
-yaml
-Copy
-Edit
-
----
-
-### ✅ After That:
-
-1. Save the file.
-2. In your CMD, run:
-
+### 1. Prerequisites
+Ensure you have the Flutter SDK installed on your system.
 ```bash
-git add README.md
-git commit -m "Fix Markdown formatting in README"
-git push
+flutter doctor
+```
+
+### 2. Setup
+Clone the repository and fetch the required dependencies.
+```bash
+flutter pub get
+```
+
+### 3. Run the App
+Launch your preferred emulator or connect a physical device, then run:
+```bash
+flutter run
+```
