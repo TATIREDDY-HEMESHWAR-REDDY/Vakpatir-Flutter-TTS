@@ -13,6 +13,9 @@ Vakpatir is a cross-platform mobile application built using the Flutter framewor
 - **Language**: Dart (SDK >= 2.17.0 with Sound Null Safety)
 - **Key Packages**: `flutter_tts`, `cupertino_icons`, `font_awesome_flutter`
 
+## Sign recognition model (`ml/`)
+The gesture input is backed by a TensorFlow model trained on the Kaggle ASL Alphabet dataset. MediaPipe extracts 21 hand landmarks per frame and a small classifier, exported to TensorFlow Lite, recognises A to Z plus `space` and `del` with 97.7% test accuracy. Recognised letters are spelled into words for the text-to-speech engine. Details, results and how to retrain are in [ml/README.md](ml/README.md).
+
 ## 💻 How to Run
 
 ### 1. Prerequisites

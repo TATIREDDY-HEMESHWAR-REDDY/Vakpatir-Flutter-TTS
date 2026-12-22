@@ -1,0 +1,9 @@
+# Python 3.12 (TensorFlow does not support 3.13+ on all platforms yet)
+tensorflow==2.22.1
+ai-edge-litert==2.5.0
+mediapipe==1.5.0
+opencv-python-headless==5.1.0.95
+numpy==2.5.5
+scikit-learn==1.10.0
+kagglehub==1.0.4
+pytest==9.2.0

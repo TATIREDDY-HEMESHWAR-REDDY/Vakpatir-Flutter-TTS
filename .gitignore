@@ -48,3 +48,8 @@ node_modules/
 venv/
 .venv/
 __pycache__/
+
+# ML
+ml/.venv/
+ml/models/hand_landmarker.task
+__pycache__/

@@ -1,0 +1,32 @@
+{
+  "test_accuracy": 0.9766,
+  "macro_f1": 0.9766,
+  "samples": {
+    "train": 11760,
+    "val": 2520,
+    "test": 2520
+  },
+  "classes": 28,
+  "worst_classes": [
+    [
+      0.927,
+      "M"
+    ],
+    [
+      0.942,
+      "N"
+    ],
+    [
+      0.945,
+      "space"
+    ]
+  ],
+  "top_confusions": [
+    "N -> M: 8",
+    "P -> Q: 4",
+    "W -> V: 3",
+    "E -> S: 3",
+    "C -> space: 2"
+  ],
+  "tensorflow": "2.22.1"
+}
